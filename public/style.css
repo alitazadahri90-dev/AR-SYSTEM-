@@ -1,0 +1,13 @@
+:root{color-scheme:dark;--bg:#070a0d;--panel:#0e151c;--line:#22313e;--green:#00ed91;--red:#ff5570;--muted:#8293a3}
+*{box-sizing:border-box}body{margin:0;padding:22px;background:radial-gradient(ellipse at 50% -20%,#12352d 0,transparent 50%),var(--bg);color:#e7f0f5;font:14px ui-monospace,Menlo,Consolas,monospace}
+header,.panel-head{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}header{border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:20px}
+h1{color:var(--green);font-size:24px;letter-spacing:2px;margin:5px 0}h2{font-size:14px;color:var(--green);letter-spacing:1px;margin:0 0 15px}small{color:var(--muted)}
+.connect,form{display:flex;gap:8px;flex-wrap:wrap}input,select,button{background:#080d12;color:#e7f0f5;border:1px solid var(--line);border-radius:5px;padding:10px;font:inherit;min-width:0}
+input:focus,select:focus{outline:1px solid var(--green)}button{cursor:pointer;color:var(--green);border-color:#16865f}button:hover{background:#123b2d}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.stat,.panel{background:rgba(14,21,28,.94);border:1px solid var(--line);border-radius:8px;padding:16px}.stat strong{display:block;color:var(--green);font-size:26px;margin-top:8px}
+.panel{margin-bottom:16px;overflow:hidden}form input:nth-child(2){flex:1;min-width:170px}.panel-head input{width:min(100%,360px)}
+.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap;font-size:12px}th,td{text-align:left;padding:11px 9px;border-bottom:1px solid var(--line)}th{color:var(--muted)}
+.key{color:var(--green);font-weight:bold}.status{font-weight:bold}.active{color:var(--green)}.unused{color:#9aa8b4}.banned,.expired,.revoked{color:var(--red)}
+.actions{display:flex;gap:5px}.actions button{padding:6px 8px;font-size:11px}.danger{color:var(--red);border-color:#8f3344}.warn{color:#ffc15c;border-color:#8f6c33}
+.logs{max-height:250px;overflow:auto;font-size:12px}.log{padding:8px 0;border-bottom:1px dashed var(--line);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.created{margin-top:12px;color:var(--green);overflow-wrap:anywhere}#notice{color:#ffc15c;min-height:20px}
+@media(max-width:650px){body{padding:12px}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start}.connect{width:100%}.connect input{flex:1}}

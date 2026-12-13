@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>License Control // Admin</title><link rel="stylesheet" href="/style.css"></head>
+<body><header><div><small>CONTROL SYSTEM / V1</small><h1>LICENSE CONTROL</h1></div>
+<div class="connect"><input id="adminSecret" type="password" placeholder="Admin secret" autocomplete="current-password"><button id="connect">CONNECT</button></div></header>
+<main><section class="stats">
+<div class="stat"><small>TOTAL KEYS</small><strong id="total">0</strong></div><div class="stat"><small>ACTIVE</small><strong id="active">0</strong></div>
+<div class="stat"><small>UNUSED</small><strong id="unused">0</strong></div><div class="stat"><small>BLOCKED / EXPIRED</small><strong id="blocked">0</strong></div></section>
+<section class="panel"><h2>GENERATE LICENSES</h2><form id="generate">
+<input id="prefix" value="KEY" maxlength="12" aria-label="Prefix"><input id="label" placeholder="Client label">
+<select id="plan"><option>PRO</option><option>VIP</option><option>TRIAL</option></select>
+<select id="days"><option value="1">1 day</option><option value="7">7 days</option><option value="30" selected>30 days</option><option value="365">365 days</option><option value="0">Lifetime</option></select>
+<input id="count" type="number" min="1" max="50" value="1" aria-label="Number of keys"><button>GENERATE</button></form>
+<div id="created" class="created"></div></section>
+<section class="panel"><div class="panel-head"><h2>LICENSE REGISTRY</h2><input id="search" placeholder="Search key, client or fingerprint"></div>
+<div class="table-wrap"><table><thead><tr><th>KEY</th><th>CLIENT / PLAN</th><th>STATUS</th><th>FINGERPRINT</th><th>EXPIRES</th><th>CHECKS</th><th>ACTIONS</th></tr></thead><tbody id="licenses"><tr><td colspan="7">Connect to load licenses.</td></tr></tbody></table></div></section>
+<section class="panel"><h2>VERIFICATION TELEMETRY</h2><div id="logs" class="logs">No telemetry loaded.</div></section>
+<p id="notice" role="status" aria-live="polite"></p></main><script src="/app.js"></script></body></html>
